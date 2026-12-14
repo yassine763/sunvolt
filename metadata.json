@@ -1,0 +1,6 @@
+{
+  "name": "SUNVOLT — Solar & Clean Energy Solutions",
+  "description": "Experience the benefits of solar power and clean energy engineering with Sunvolt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
